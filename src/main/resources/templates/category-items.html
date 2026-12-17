@@ -3,15 +3,16 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title th:text="${category?.name} + ' - PicknCart'">Category Items</title>
+<title th:text="${category?.name} + ' - Glocery'">Category Items</title>
 <link rel="stylesheet" href="/style/category-items.css"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="/style/responsive.css"/>
 </head>
 <body>
   <header class="fixed top-0 w-full z-50 bg-white-80 backdrop-blur-md border-b border-gray-200 shadow-[0_4px_20px_rgba(0,0,0,0.05)]">
     <div class="flex justify-between items-center px-4 md-px-8 py-3 max-w-7xl mx-auto">
-      <div class="text-2xl font-black text-teal-700 tracking-tight">PicknCart</div>
+      <div class="text-2xl font-black text-teal-700 tracking-tight">Glocery</div>
       <nav class="hidden md:flex items-center space-x-8">
         <a class="text-gray-600 hover:text-teal-600 transition-colors" href="/">Home</a>
         <a class="text-gray-600 hover:text-teal-600 transition-colors" href="/categories">Categories</a>
@@ -57,7 +58,7 @@
 
   <footer class="bg-gray-100 w-full rounded-t-3xl border-t border-gray-200">
     <div class="flex flex-col md-flex-row justify-between items-center px-8 py-12 gap-6 max-w-7xl mx-auto">
-      <div class="font-bold text-gray-900 text-lg">PicknCart</div>
+      <div class="font-bold text-gray-900 text-lg">Glocery</div>
       <div class="flex gap-8">
         <a class="text-gray-500 hover:text-teal-600 transition-colors" href="/">Home</a>
         <a class="text-gray-500 hover:text-teal-600 transition-colors" href="/categories">Categories</a>

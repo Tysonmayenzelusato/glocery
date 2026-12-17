@@ -240,9 +240,6 @@ body {
   flex-direction: column;
 }
 
-.md-flex-row {
-  flex-direction: row;
-}
 
 .gap-8 {
   gap: 2rem;

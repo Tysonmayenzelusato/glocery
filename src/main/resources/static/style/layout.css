@@ -115,10 +115,6 @@ body {
   display: none;
 }
 
-.md-flex {
-  display: flex;
-}
-
 .gap-6 {
   gap: 1.5rem;
 }
@@ -155,9 +151,6 @@ body {
   position: relative;
 }
 
-.sm-block {
-  display: block;
-}
 
 .absolute {
   position: absolute;
@@ -290,9 +283,6 @@ body {
   grid-template-columns: repeat(1, minmax(0, 1fr));
 }
 
-.lg-grid-cols-2 {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
 
 .gap-12 {
   gap: 3rem;
@@ -1011,3 +1001,32 @@ body {
 .empty-state-copy { font-size: 1.2rem; margin-top: 16px; }
 .icon-link { color: inherit; display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
 .icon-filled { font-variation-settings: 'FILL' 1; }
+
+/* Responsive fixes */
+html, body { overflow-x: hidden; }
+img { max-width: 100%; height: auto; }
+
+@media (max-width: 767px) {
+  header .max-w-7xl { flex-wrap: wrap; gap: 10px; }
+  header nav.hidden { display: flex; order: 3; width: 100%; justify-content: center; gap: 14px; flex-wrap: wrap; padding-top: 4px; }
+  header nav.hidden a { font-size: 14px; }
+  .w-64 { width: 100%; max-width: 100%; }
+  .hero-section h1 { font-size: 2rem; line-height: 1.15; }
+  .hero-section p { font-size: 1rem; }
+  .hero-section { padding: 48px 16px; }
+  .section-title { font-size: 1.6rem; margin-bottom: 24px; }
+  .products-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 14px; padding: 0 12px; margin-bottom: 36px; }
+  .product-img { height: 170px; }
+  .categories-grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; padding: 0 12px; margin-bottom: 36px; }
+  .footer .max-w-7xl, footer .max-w-7xl { padding-left: 16px; padding-right: 16px; }
+  .flash-msg { left: 12px; right: 12px; top: 76px; }
+}
+@media (max-width: 480px) {
+  .products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding: 0 10px; }
+  .product-img { height: 140px; }
+  .product-info { padding: 12px; }
+  .product-info h3 { font-size: 0.95rem; }
+  .product-info .price { font-size: 1.05rem; }
+  .categories-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hero-section h1 { font-size: 1.75rem; }
+}

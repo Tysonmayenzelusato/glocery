@@ -3,15 +3,16 @@
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Order History | PicknCart</title>
+  <title>Order History | Glocery</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
   <link href="/style/orders.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="/style/responsive.css"/>
 </head>
 <body>
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand-logo" href="/">PicknCart</a>
+      <a class="brand-logo" href="/">Glocery</a>
       <nav class="primary-nav" aria-label="Primary navigation">
         <a class="nav-link" href="/">Home</a>
         <a class="nav-link" href="/categories">Categories</a>
@@ -118,7 +119,7 @@
                 <img class="product-thumb" th:src="${oi.item != null && oi.item.imageUrl != null ? oi.item.imageUrl : 'https://via.placeholder.com/96x96'}" th:alt="${oi.item != null ? oi.item.name : 'Product'}"/>
                 <div class="product-info">
                   <h4 th:text="${oi.item != null ? oi.item.name : 'Product unavailable'}">Product</h4>
-                  <p th:text="${oi.item != null && oi.item.category != null ? oi.item.category.name : 'PicknCart Merchant'}">Store</p>
+                  <p th:text="${oi.item != null && oi.item.category != null ? oi.item.category.name : 'Glocery Merchant'}">Store</p>
                 </div>
                 <div class="product-quantity">
                   <span class="meta-label">Qty</span>
@@ -141,7 +142,7 @@
             <div class="detail-panel">
               <span class="meta-label">Payment</span>
               <p th:text="${order.paymentMethod != null && !order.paymentMethod.isBlank() ? order.paymentMethod : 'Payment method unavailable'}">Payment</p>
-              <small>Secure PicknCart checkout</small>
+              <small>Secure Glocery checkout</small>
             </div>
             <div class="order-actions">
               <a class="action-button ghost" th:href="${'#order-items-' + order.id}">
@@ -190,7 +191,7 @@
       <div class="support-card">
         <div>
           <h3>Secured Payments</h3>
-          <p>All transactions on PicknCart are protected with enterprise-grade checkout safeguards.</p>
+          <p>All transactions on Glocery are protected with enterprise-grade checkout safeguards.</p>
         </div>
         <div class="support-icons">
           <div class="support-pill mpesa">M-PESA</div>
@@ -203,8 +204,8 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-brand">
-        <h2>PicknCart</h2>
-        <p class="footer-copy">&copy; 2024 PicknCart Tanzania. All payments secured by M-Pesa &amp; Tigo Pesa.</p>
+        <h2>Glocery</h2>
+        <p class="footer-copy">&copy; 2024 Glocery Tanzania. All payments secured by M-Pesa &amp; Tigo Pesa.</p>
       </div>
       <div class="footer-links">
         <a href="/">Home</a>

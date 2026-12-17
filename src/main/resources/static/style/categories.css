@@ -721,3 +721,17 @@ main {
 .icon-link { color: inherit; display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
 .empty-state-icon { font-size: 64px; }
 .support-link { text-decoration: none; }
+
+@media (max-width: 480px) {
+  main {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+
+  .support-link {
+    right: 16px;
+    bottom: 16px;
+    width: 48px;
+    height: 48px;
+  }
+}

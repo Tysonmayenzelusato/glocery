@@ -1,4 +1,4 @@
-# PicknCart - E-commerce Application
+# Glocery - E-commerce Application
 
 A modern e-commerce platform built with Spring Boot and Thymeleaf for the Dar es Salaam market.
 
@@ -27,8 +27,8 @@ A modern e-commerce platform built with Spring Boot and Thymeleaf for the Dar es
 ```
 src/
 ├── main/
-│   ├── java/com/pickncart/
-│   │   ├── PickncartApplication.java     # Main application class
+│   ├── java/com/glocery/
+│   │   ├── GloceryApplication.java     # Main application class
 │   │   ├── config/
 │   │   │   └── SecurityConfig.java       # Security configuration
 │   │   ├── controller/
@@ -164,7 +164,7 @@ The application supports:
 ### Docker Deployment
 ```dockerfile
 FROM openjdk:25-jdk-slim
-COPY target/pickncart-0.0.1-SNAPSHOT.jar app.jar
+COPY target/glocery-0.0.1-SNAPSHOT.jar app.jar
 EXPOSE 8080
 ENTRYPOINT ["java", "-jar", "/app.jar"]
 ```
@@ -184,10 +184,10 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## Support
 
 For support and questions:
-- Email: support@pickncart.co.tz
+- Email: support@glocery.co.tz
 - Phone: +255 123 456 789
 - Location: Dar es Salaam, Tanzania
 
 ---
 
-© 2026 PicknCart - Dar es Salaam, Tanzania
+© 2026 Glocery - Dar es Salaam, Tanzania
